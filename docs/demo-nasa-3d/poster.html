@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Mars Climate Orbiter · Bản in A1</title>
+  <style>
+    @page { size: 841mm 594mm; margin: 0; }
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      --unit: min(1vw, 8.41mm);
+      margin: 0; background: #13161e; color: #f9f1ea;
+      font: 500 calc(1.95 * var(--unit))/1.43 Inter, Aptos, "Segoe UI", sans-serif;
+      print-color-adjust: exact; -webkit-print-color-adjust: exact;
+    }
+    .poster { width: calc(100 * var(--unit)); min-height: calc(70.4 * var(--unit)); margin: auto; }
+    .hero { position: relative; overflow: hidden; height: calc(30.35 * var(--unit)); background: #0a0d16; display: grid; align-content: center; padding: 0 calc(5 * var(--unit)); isolation: isolate; }
+    .hero::before { position: absolute; z-index: -1; content: ""; inset: 0; background: linear-gradient(90deg, #080b13 1%, #080b13ef 25%, #080b130f 77%); }
+    .hero img { position: absolute; z-index: -2; width: 86%; height: 100%; object-fit: cover; object-position: center; top: 0; right: 0; }
+    .overline, .footer, time { color: #ffc0a1; text-transform: uppercase; letter-spacing: .14em; font-weight: 750; font-size: calc(1.3 * var(--unit)); }
+    h1 { margin: calc(1.2 * var(--unit)) 0; letter-spacing: -.066em; font-size: calc(7.3 * var(--unit)); line-height: .87; }
+    h2, h3, p { margin: 0; }
+    .hero p { color: #ded8dc; max-width: 26ch; }
+    .hero .overline { color: #ffc0a1; max-width: none; }
+    .hero .credit { position: absolute; bottom: calc(1.05 * var(--unit)); right: calc(3 * var(--unit)); font-size: calc(1.04 * var(--unit)); color: #d5cdd2; }
+    .story { padding: calc(2.7 * var(--unit)) calc(5 * var(--unit)) calc(1.6 * var(--unit)); }
+    .story h2 { font-size: calc(2.9 * var(--unit)); line-height: 1.1; letter-spacing: -.05em; }
+    .timeline { margin: calc(1.6 * var(--unit)) 0 calc(2.15 * var(--unit)); display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(1.9 * var(--unit)); }
+    .timeline article { border-top: calc(.24 * var(--unit)) solid #f29b74; padding-top: calc(.8 * var(--unit)); }
+    .timeline h3 { font-size: calc(1.83 * var(--unit)); margin: calc(.22 * var(--unit)) 0; letter-spacing: -.026em; }
+    .timeline p { color: #d9d3da; font-size: calc(1.38 * var(--unit)); }
+    .proposal { display: grid; grid-template-columns: 1.07fr 2.6fr; gap: calc(2.15 * var(--unit)); background: #25202a; border: calc(.1 * var(--unit)) solid #776568; padding: calc(1.35 * var(--unit)) calc(1.7 * var(--unit)); }
+    .proposal h2 { font-size: calc(2.55 * var(--unit)); }
+    .proposal p { font-size: calc(1.45 * var(--unit)); color: #eee3e4; }
+    .proposal strong { color: #ffc0a1; }
+    .footer { margin-top: calc(1.35 * var(--unit)); display: flex; justify-content: space-between; gap: calc(1 * var(--unit)); font-size: calc(.97 * var(--unit)); color: #cbc0ca; letter-spacing: .045em; text-transform: none; }
+    a { color: inherit; text-decoration-thickness: .07em; text-underline-offset: .18em; }
+    .timeline a { white-space: nowrap; }
+    @media print { body { --unit: 8.41mm; } }
+  </style>
+</head>
+<body>
+  <main class="poster">
+    <header class="hero">
+      <img src="mars-still.jpg" alt="Minh họa tàu Mars Climate Orbiter trước Sao Hỏa">
+      <p class="overline">Data Governance / Ca 1 / NASA 1999</p>
+      <h1>Mars Climate<br>Orbiter</h1>
+      <p>Điều gì xảy ra khi một tín hiệu bất thường chưa được xử lý đến cùng?</p>
+      <p class="credit">Minh họa 3D · Quỹ đạo và kích thước được giản lược</p>
+    </header>
+    <section class="story" aria-labelledby="timeline-title">
+      <h2 id="timeline-title">Khoảng năm tháng từ tín hiệu đến chẩn đoán</h2>
+      <div class="timeline">
+        <article>
+          <time datetime="1999-04">Tháng 4</time>
+          <h3>Dấu hiệu bất thường</h3>
+          <p>Kỹ sư dẫn đường phát hiện dữ liệu làm mô hình đánh giá thấp ảnh hưởng các lần đẩy lên quỹ đạo. <a href="https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18">Tr. 18</a></p>
+        </article>
+        <article>
+          <time datetime="1999-09-23">23 tháng 9</time>
+          <h3>Mất liên lạc</h3>
+          <p>Tín hiệu từ tàu không quay lại sau khi tàu đi khuất phía sau Sao Hỏa. <a href="https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=13">Tr. 13</a></p>
+        </article>
+        <article>
+          <time datetime="1999-09-29">29 tháng 9</time>
+          <h3>Xác định lỗi đơn vị</h3>
+          <p>Tệp xung lực dùng lbf·s. Phần mềm dẫn đường đọc số theo N·s và đánh giá thấp tác động khoảng 4,45 lần. <a href="https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=14">Tr. 14</a></p>
+        </article>
+        <article>
+          <time datetime="1999-11-10">10 tháng 11</time>
+          <h3>Công bố báo cáo</h3>
+          <p>NASA ghi nhận các trao đổi qua email và việc quy trình chính thức ít được sử dụng. <a href="https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=22">Tr. 22</a></p>
+        </article>
+      </div>
+      <div class="proposal">
+        <h2>Kiểm soát nhóm đề xuất</h2>
+        <p><strong>Đối chiếu biến thiên vận tốc Δv mặt đất với số do tàu tính.</strong> Nếu thiếu tham chiếu hoặc độ lệch vượt ngưỡng lớn hơn giữa <strong>5% độ lớn Δv tàu và 0,01 mm/s</strong>, giữ nghiệm quỹ đạo ở trạng thái chờ duyệt và mở phiếu bất thường ISA. Người phê duyệt được đề xuất là Kỹ sư hệ thống nhiệm vụ.</p>
+      </div>
+      <footer class="footer">
+        <span>Gia Bảo / Trình bày 2 phút</span>
+        <span>Nguồn <a href="https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf">NASA Mishap Investigation Board, Phase I Report</a> · Bề mặt Sao Hỏa NASA/JPL-Caltech</span>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
