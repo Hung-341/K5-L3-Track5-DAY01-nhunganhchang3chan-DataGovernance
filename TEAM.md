@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 01
 
 - **Tên nhóm** — `nhunganhchang3chan`
-- **Lớp**
+- **Lớp** — L3 Track 5
 - **Các ca phân tích** — [Ca 1 · Mars Climate Orbiter](docs/ho-so-ca/mars-climate-orbiter.md) · [Ca 2 · London Whale](docs/ho-so-ca/london-whale.md) · [Ca 3 · Robodebt](docs/ho-so-ca/robodebt.md)
 
 Bài nộp của nhóm nằm ở [`capstone/nhunganhchang3chan/`](capstone/nhunganhchang3chan/). Gia Bảo dùng [ghi chú trình bày](docs/demo-gia-bao-nasa.md) để tập demo.
