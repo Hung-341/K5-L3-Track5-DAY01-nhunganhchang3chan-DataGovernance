@@ -16,19 +16,19 @@ Bài nộp của nhóm nằm ở [`capstone/nhunganhchang3chan/`](capstone/nhung
 
 ## INDIVIDUAL
 
-Mỗi thành viên tự ghi một việc cụ thể mình đã làm và một điều đã học từ ca của nhóm.
+Mỗi thành viên tự rà và chỉnh phần nháp dưới đây theo việc mình đã làm và điều mình học được.
 
 ### Trần Gia Bảo — 2A202603914
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp** — Tôi chọn ca NASA, phụ trách tổng hợp dòng thời gian và chuẩn bị demo ba thẻ kiểm soát để trình bày bài nhóm.
+- **Điều tôi học được** — Khi dựng dòng thời gian, tôi học cách phân biệt lúc có người thấy dấu hiệu, lúc xác định được nguyên nhân và lúc công bố kết luận điều tra.
 
 ### Lê Gia Hưng — 2A202603706
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp** — Tôi phân tích câu 1–6 của Phần A, dẫn nguồn báo cáo NASA và đề xuất các vai trò quản trị cho hai bảng dữ liệu CaseCo.
+- **Điều tôi học được** — Một quy tắc chất lượng chỉ có thể áp dụng nhất quán khi có điều kiện kích hoạt rõ ràng và một chức danh có thẩm quyền chốt cách xử lý.
 
 ### Nguyễn Thế Hoàng — 2A202603718
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp** — Tôi ước tính ba loại thiệt hại, xây dựng ba thẻ kiểm soát và bổ sung phần quyền riêng tư trong bản đồ vai trò CaseCo.
+- **Điều tôi học được** — Đối chiếu với nguồn độc lập có thể phát hiện giá trị sai ngay cả khi nhãn đơn vị ghi đúng. Tôi cũng học cách so chi phí kiểm soát với thiệt hại kỳ vọng tránh được.
