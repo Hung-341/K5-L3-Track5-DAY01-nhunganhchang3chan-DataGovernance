@@ -2,7 +2,7 @@
 
 > **Ví dụ hư cấu.** CaseCo là công ty giả lập. Nguồn: [Hồ sơ CaseCo](../../docs/handouts/01-ho-so-caseco.md), mục "Ba bảng dữ liệu dùng trong ngày" và "Các bên trong công ty".
 
-Phân công: Hưng viết các dòng Owner, Steward, Custodian, Consumer, "Dữ liệu này của ai?", "Thế nào là đúng?", "Hỏng thì ai sửa, ai ký?". Hoàng viết các dòng về Luật 60/2024, Luật 91/2025, "Ai được dùng, vào mục đích gì?" và "Câu nào nhóm chưa trả lời được?".
+Các chức danh, ngưỡng chất lượng và điều kiện cấp quyền dưới đây là đề xuất cho CaseCo dựa trên hồ sơ. Bản đồ áp dụng cho hai bảng được giao trong capstone.
 
 | | Bảng doanh thu theo kênh | Bảng dữ liệu chuyến đi |
 |---|---|---|
@@ -10,18 +10,21 @@ Phân công: Hưng viết các dòng Owner, Steward, Custodian, Consumer, "Dữ 
 | Steward | **Trưởng nhóm Phân tích kinh doanh.** Nhóm này viết cách tổng hợp doanh thu theo kênh, nên là nơi giữ định nghĩa "kênh", "doanh thu" và quy tắc chất lượng hằng ngày. | **Chuyên viên quản lý dữ liệu vận hành** (vai trò cần lập trong khối Vận hành). Hồ sơ hiện không có ai giữ định nghĩa các trường của bảng chuyến đi, nên nhóm đề xuất lập chức danh này và giao giờ làm thật cho việc đó. |
 | Custodian | **Trưởng nhóm Data Engineering.** Nhóm này chạy khâu xử lý tổng hợp, có quyền trên hệ thống nhưng không quyết định con số nghĩa là gì. | **Trưởng nhóm Data Engineering** (lưu bảng trong kho dữ liệu). Phía ghi dữ liệu là **Trưởng nhóm kỹ thuật ứng dụng đặt xe**, vì ứng dụng ghi mỗi chuyến tự động khi chuyến kết thúc. |
 | Consumer | **Tổng giám đốc** (ban điều hành, dùng để quyết ngân sách) và **Giám đốc Marketing** (dùng để phân bổ chi tiêu theo kênh). | **Trưởng nhóm Phân tích kinh doanh** (phân tích) và **Trưởng nhóm Định giá** (dùng dữ liệu chuyến để huấn luyện mô hình giá giờ cao điểm). Đối tác bảo hiểm mới chỉ đang xin dữ liệu, chưa phải consumer. |
-| Thuật ngữ Luật Dữ liệu tương ứng (chủ sở hữu, chủ quản; xem [trích luật](../../docs/handouts/08-trich-luat-du-lieu-60-2024.md)) | … | … |
-| Vai trò theo Luật 91/2025, nếu là dữ liệu cá nhân (xem [trích luật](../../docs/handouts/09-trich-luat-bao-ve-du-lieu-ca-nhan-91-2025.md)) | … | … |
-| Dữ liệu này của ai? | Của CaseCo. Bên quyết định thay công ty là Giám đốc Tài chính. | Của CaseCo, do Trưởng khối Vận hành quyết định thay công ty. Hành khách là người được dữ liệu phản ánh (chủ thể dữ liệu), không phải một vai quản trị. |
-| Ai được dùng, vào mục đích gì? | … | … |
+| Thuật ngữ Luật Dữ liệu 60/2024 | **Chủ sở hữu dữ liệu:** CaseCo, với giả định công ty có quyền quyết định đối với bảng tổng hợp do mình tạo. **Chủ quản dữ liệu:** CaseCo tổ chức quản lý, vận hành qua Phân tích kinh doanh và Data Engineering theo phân công nội bộ. | **Chủ sở hữu dữ liệu:** CaseCo, với giả định công ty có quyền quyết định đối với bộ dữ liệu do ứng dụng tạo lập trong phạm vi pháp luật cho phép. **Chủ quản dữ liệu:** CaseCo tổ chức quản lý, vận hành qua đội ứng dụng đặt xe và Data Engineering. **Chủ thể dữ liệu:** hành khách được bản ghi phản ánh. |
+| Vai trò theo Luật 91/2025 | Bảng tổng hợp theo ngày và kênh nằm ngoài phạm vi dữ liệu cá nhân nếu kết quả thực sự không thể xác định hoặc giúp xác định cá nhân. Nếu chỉ số trên dashboard vẫn có thể truy về một người, cần đánh giá lại trước khi cấp quyền. | **CaseCo** là bên **kiểm soát và xử lý dữ liệu cá nhân** nếu công ty quyết định mục đích, phương tiện và trực tiếp thu thập, lưu trữ, phân tích dữ liệu. **Hành khách** là **chủ thể dữ liệu cá nhân**. Đối tác bảo hiểm mới đề nghị nhận dữ liệu. Nếu họ tự quyết định mục đích và phương tiện xử lý thì xem xét tư cách bên kiểm soát, hoặc bên kiểm soát và xử lý nếu họ trực tiếp xử lý. Tư cách bên xử lý chỉ phù hợp nếu làm theo yêu cầu của CaseCo thông qua hợp đồng. |
+| Dữ liệu này của ai? | Bảng của CaseCo. Giám đốc Tài chính giữ quyền quyết định nội bộ về bảng. | CaseCo quản trị bảng và Trưởng khối Vận hành chịu trách nhiệm nội bộ. Hành khách là người được dữ liệu phản ánh và có quyền của chủ thể dữ liệu cá nhân. |
+| Ai được dùng, vào mục đích gì? | Ban điều hành xem doanh thu theo kênh để theo dõi và duyệt ngân sách. Marketing xem số tổng hợp để phân bổ và đánh giá chi tiêu theo kênh. Phân tích kinh doanh truy cập dữ liệu cần thiết để tổng hợp, kiểm tra và đối soát. | Nhân sự Vận hành được phân quyền xem các trường cần thiết để xử lý một chuyến cụ thể. Số điện thoại và điểm đón/trả chính xác chỉ mở cho hồ sơ cần xử lý. Nhóm Phân tích dùng dữ liệu đã khử nhận dạng, ưu tiên số liệu tổng hợp theo khu vực và khung giờ để đo nhu cầu và chất lượng dịch vụ. Chưa cấp dữ liệu cá nhân cho đối tác bảo hiểm khi chưa làm rõ mục đích, trường dữ liệu tối thiểu và căn cứ cung cấp. Nếu dùng sự đồng ý làm căn cứ, áp dụng Điều 9 và Điều 15 khoản 2 điểm b. |
 | Thế nào là đúng? | Tổng doanh thu các kênh của một tháng khớp với doanh thu trên sổ cái tháng đó, lệch không quá 1%. Mỗi giao dịch thuộc đúng một kênh, không giao dịch nào bị đếm hai lần hay bị bỏ sót. Mọi kênh dùng cùng đơn vị (VND) và cùng cách ghi nhận (trước hay sau hoàn tiền, chiết khấu). Số của ngày D có trên dashboard trước 8:00 ngày D+1. | Mỗi chuyến có một mã duy nhất. Giờ kết thúc sau giờ bắt đầu. Giá lớn hơn 0 và bằng giá tính theo bảng giá cước có hiệu lực tại thời điểm đặt. Điểm đón và trả có tọa độ hợp lệ. Số điện thoại đúng định dạng. Bản ghi xuất hiện trong kho chậm nhất 24 giờ sau khi chuyến kết thúc. |
 | Hỏng thì ai sửa, ai ký? | Trưởng nhóm Data Engineering sửa khâu xử lý nếu lỗi nằm ở tác vụ nạp. Trưởng nhóm Phân tích kinh doanh sửa nếu lỗi nằm ở cách tổng hợp. Giám đốc Tài chính ký cho công bố lại số và báo ban điều hành nếu số sai đã được dùng để quyết định. | Trưởng nhóm kỹ thuật ứng dụng sửa nếu ứng dụng ghi sai. Trưởng nhóm Data Engineering sửa nếu lỗi nằm ở khâu lưu. Trưởng khối Vận hành ký xác nhận dữ liệu đã đúng trở lại trước khi các nhóm dùng tiếp. |
-| Câu nào nhóm chưa trả lời được? | … | … |
+| Câu nào nhóm chưa trả lời được? | Marketing cần số liệu ở mức ngày/kênh hay cần thêm chiều đối tác hoặc địa bàn? Với nhóm có ít giao dịch, ngưỡng nào đủ để hạn chế nhận dạng lại khi kết hợp dữ liệu khác? | Đối tác bảo hiểm xin dữ liệu để xác minh một yêu cầu bồi thường hay để định giá sản phẩm? Cần những trường nào, lưu bao lâu, và CaseCo sẽ dựa vào căn cứ nào để cung cấp? |
+
+- Chủ sở hữu và chủ quản là thuật ngữ pháp lý. Owner, steward và custodian là vai trò nội bộ. Phạm vi chủ quản có thể bao gồm xây dựng, quản lý, vận hành và khai thác dữ liệu. [Luật Dữ liệu 60/2024/QH15, Điều 3 khoản 12–15 và Điều 15 khoản 4](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat60.pdf)
+- Bản đồ dùng tiêu chí khả năng nhận dạng và phân vai dựa trên mục đích, phương tiện và hoạt động xử lý thực tế. [Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15, Điều 2 khoản 1, 5–11, Điều 3 khoản 2, Điều 9 và Điều 15 khoản 2](https://congbao.chinhphu.vn/van-ban/luat-so-91-2025-qh15-45578.htm)
 
 ### Tự kiểm trước khi nộp
 
 - [x] Không ô owner nào ghi tên một phòng ban: hai owner là Giám đốc Tài chính và Trưởng khối Vận hành.
 - [x] Data Engineering không là owner của bảng nào: chỉ là custodian.
-- [ ] Bảng chuyến đi có ghi vai trò theo Luật 91/2025 (phần của Hoàng).
+- [x] Bảng chuyến đi có ghi vai trò theo Luật 91/2025.
 - [x] Hành khách (chủ thể dữ liệu) không bị ghi là một vai trò quản trị.
-- [ ] Dòng cuối có ít nhất một câu chưa trả lời được (phần của Hoàng).
+- [x] Dòng cuối có câu chưa trả lời được cho cả hai bảng.

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101217">
+  <title>Mars Climate Orbiter · Hồ sơ NASA 1999</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="vendor/three-runtime.js"></script>
+  <script defer src="vendor/mars-texture.js"></script>
+  <script defer src="scene.js"></script>
+  <script defer src="presentation.js"></script>
+</head>
+<body>
+  <main id="demo" class="shell" data-chapter="0">
+    <header class="masthead">
+      <span class="mission-brand"><i class="orbit-mark" aria-hidden="true"></i> Mars Climate Orbiter</span>
+      <span class="course">Data Governance <span aria-hidden="true">/</span> Ca 1</span>
+      <button id="fullscreen" class="quiet-button" type="button"><span aria-hidden="true">⛶</span> Toàn màn hình</button>
+    </header>
+
+    <section class="stage" aria-label="Mô phỏng Mars Climate Orbiter">
+      <div id="scene" class="scene" role="img" aria-label="Mô hình ba chiều của Sao Hỏa và tàu Mars Climate Orbiter">
+        <img class="fallback-image" src="mars-still.jpg" alt="" aria-hidden="true">
+      </div>
+      <div class="scrim" aria-hidden="true"></div>
+      <div class="chapter-copy">
+        <p class="eyebrow" id="chapter-date">Tháng 4 · 1999</p>
+        <div class="chapter-text" aria-live="polite" aria-atomic="true">
+          <h1 id="chapter-title">Tín hiệu<br>bất thường</h1>
+          <p id="chapter-summary">Kỹ sư dẫn đường nhận thấy tệp dữ liệu mới làm mô hình đánh giá thấp ảnh hưởng của các lần đẩy lên quỹ đạo.</p>
+        </div>
+        <dl id="fact" class="fact">
+          <dt id="fact-label">Từ tín hiệu đến chẩn đoán</dt>
+          <dd id="fact-value">Khoảng 5 tháng</dd>
+        </dl>
+        <a id="chapter-source" class="source-link" href="https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf#page=18" target="_blank" rel="noopener">NASA Phase I · tr. 18 ↗</a>
+      </div>
+      <div id="viewport-help" class="viewport-help">Kéo để xoay <span aria-hidden="true">·</span> Cuộn để thu phóng</div>
+      <div class="trajectory-key" aria-label="Chú thích hai đường quỹ đạo">
+        <span class="key-reference">Đường dẫn đường dự kiến</span>
+        <span class="key-reconstruction">Đường tái dựng sau sự cố</span>
+      </div>
+      <aside class="check-example" aria-label="Ví dụ đối chiếu biến thiên vận tốc">
+        <p>Một sự kiện AMD <span>· ví dụ minh họa</span></p>
+        <dl>
+          <div><dt>Mặt đất</dt><dd>1,00 mm/s</dd></div>
+          <div><dt>Tàu tính</dt><dd>4,45 mm/s</dd></div>
+        </dl>
+        <strong>Lệch 77,5% → chờ duyệt</strong>
+      </aside>
+      <p class="stage-caption">Minh họa 3D · Quỹ đạo và kích thước được giản lược</p>
+    </section>
+
+    <section class="player" aria-label="Điều khiển trình bày">
+      <div class="play-controls">
+        <button id="play" class="play" type="button" aria-label="Phát 2 phút"><span id="play-icon" aria-hidden="true">▶</span><span id="play-label">Phát 2 phút</span></button>
+        <button id="restart" class="quiet-button reset" type="button" aria-label="Về đầu" title="Về đầu">↺</button>
+        <output id="clock" for="progress">0:00 <span>/ 2:00</span></output>
+      </div>
+      <input id="progress" class="progress" aria-label="Thời gian trình bày" type="range" min="0" max="120" value="0" step="0.1">
+      <nav class="chapters" aria-label="Bốn mốc của sự cố">
+        <button type="button" data-index="0" aria-current="step"><span>1</span> <span><small>Tháng 4</small><strong>Dấu hiệu</strong></span></button>
+        <button type="button" data-index="1"><span>2</span> <span><small>23/09</small><strong>Mất liên lạc</strong></span></button>
+        <button type="button" data-index="2"><span>3</span> <span><small>29/09</small><strong>Xác định lỗi</strong></span></button>
+        <button type="button" data-index="3"><span>4</span> <span><small>10/11</small><strong>Bài học</strong></span></button>
+      </nav>
+    </section>
+
+    <footer class="footer">
+      <span>Gia Bảo <span class="separator">/</span> Trình bày 2 phút</span>
+      <span class="shortcuts"><kbd>1</kbd>–<kbd>4</kbd> Đổi mốc <span class="separator">/</span> <kbd>Space</kbd> Phát hoặc dừng</span>
+      <a href="mars-climate-orbiter-a1.pdf">Bản in A1 ↓</a>
+    </footer>
+    <noscript><p class="notice">Cần bật JavaScript để trình chiếu. Có thể mở bản in A1 ở cuối trang.</p></noscript>
+  </main>
+</body>
+</html>

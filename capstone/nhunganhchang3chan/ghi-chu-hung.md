@@ -2,6 +2,8 @@
 
 Tài liệu nội bộ để Hưng bảo vệ Phần A câu 1–6 và bản đồ vai trò. Không bắt buộc nộp. Số trang "tr." là trang in của báo cáo NASA MIB Phase I (10/11/1999), trùng số trang PDF.
 
+Ghi chú giữ lập luận và ngưỡng sơ bộ của Hưng. Khi trình bày, dùng ngưỡng đã thống nhất từ [Thẻ 2 trong báo cáo nhóm](REPORT.md#thẻ-2--đối-chiếu-biến-thiên-vận-tốc-với-dữ-liệu-tính-trên-tàu). Hệ số 4,45 áp dụng cho quy đổi cùng một giá trị xung lực. Phép đối chiếu biến thiên vận tốc cần chuẩn hóa hai nguồn trước khi đánh giá sai lệch.
+
 ## Bước 0 · Đọc gì, theo thứ tự nào
 
 1. Rubric trước, để biết mỗi câu được chấm thế nào. Câu 4 nặng nhất (20 điểm), và chỉ nêu lỗi kỹ thuật thì được 0.
