@@ -12,7 +12,7 @@ Bài nộp của nhóm nằm ở [`capstone/nhunganhchang3chan/`](capstone/nhung
 
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | Trần Gia Bảo | 2A202603914 | Trưởng nhóm + Người trình bày | Dòng thời gian, tóm tắt lãnh đạo, đề xuất, cam kết nhóm, ráp bài, demo (xem [PHAN-CONG.md](PHAN-CONG.md)) |
+| 1 | Trần Gia Bảo | 2A202603914 | Trưởng nhóm + Người trình bày | Dòng thời gian, tóm tắt lãnh đạo, đề xuất, cam kết nhóm, ráp bài, demo |
 | 2 | Lê Gia Hưng | 2A202603706 | Steward dữ liệu + Phụ trách rủi ro AI | Phần A câu 1–6, bản đồ vai trò (owner/steward/custodian/consumer) |
 | 3 | Nguyễn Thế Hoàng | 2A202603718 | Phụ trách quyền riêng tư + Kiểm soát/chi phí | Phần A câu 7, 3 thẻ kiểm soát, bản đồ vai trò (Luật 60/2024, 91/2025) |
 
