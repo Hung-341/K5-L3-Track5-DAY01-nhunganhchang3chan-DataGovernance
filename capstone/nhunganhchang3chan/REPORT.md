@@ -1,14 +1,16 @@
 # Báo cáo nhóm · Mổ xẻ một sự cố
 
 - **Nhóm:** nhunganhchang3chan
-- **Thành viên:** Gia Bảo (Trưởng nhóm, Người trình bày) · Hưng (Steward dữ liệu, Phụ trách rủi ro AI) · Hoàng (Phụ trách quyền riêng tư, Kiểm soát/chi phí)
+- **Thành viên:** Trần Gia Bảo (Trưởng nhóm, Người trình bày) · Lê Gia Hưng (Steward dữ liệu, Phụ trách rủi ro AI) · Nguyễn Thế Hoàng (Phụ trách quyền riêng tư, Kiểm soát/chi phí)
 - **Ca được giao:** Mars Climate Orbiter (NASA, 1999)
 
 Nguồn chính của ca là [hồ sơ Mars Climate Orbiter](../../docs/ho-so-ca/mars-climate-orbiter.md) và [báo cáo điều tra giai đoạn I của NASA](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf), công bố ngày 10/11/1999 và viết tắt **MIB** bên dưới. Các số trang theo bản in của báo cáo.
 
 ## Tóm tắt cho lãnh đạo
 
-Qua ca Mars Climate Orbiter, nhóm xác định quyết định còn thiếu là quy tắc buộc đưa sai lệch dữ liệu dẫn đường vào quy trình xử lý chính thức và giao quyền chốt trước khi dùng lại kết quả. Từ tín hiệu đầu tiên đến khi xác định lỗi đơn vị là khoảng **152–181 ngày**, tùy ngày phát hiện ban đầu trong tháng 4/1999. Trong kế hoạch khắc phục giả định sau điều tra, đề nghị **Kỹ sư hệ thống nhiệm vụ** ký duyệt phép đối chiếu biến thiên vận tốc với dữ liệu trên tàu trước **19/11/1999** để giữ dữ liệu sai ngoài mô hình điều hướng.
+- **Kết luận** — Qua ca Mars Climate Orbiter, nhóm xác định quyết định còn thiếu là quy tắc buộc đưa sai lệch dữ liệu dẫn đường vào quy trình xử lý chính thức và giao quyền chốt trước khi dùng lại kết quả.
+- **Con số đáng chú ý nhất** — Từ tín hiệu đầu tiên đến khi xác định lỗi đơn vị là khoảng **152–181 ngày**, tùy ngày phát hiện ban đầu trong tháng 4/1999.
+- **Đề nghị** — Trong kế hoạch khắc phục giả định sau điều tra, đề nghị **Kỹ sư hệ thống nhiệm vụ** ký duyệt phép đối chiếu biến thiên vận tốc với dữ liệu trên tàu trước **19/11/1999** để giữ dữ liệu sai ngoài mô hình điều hướng.
 
 ## Dòng thời gian
 
