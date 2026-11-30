@@ -10,8 +10,9 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phần việc phụ trách |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | Gia Bảo | | Trưởng nhóm + Người trình bày | Dòng thời gian, tóm tắt lãnh đạo, đề xuất, cam kết nhóm, ráp bài, demo (xem [PHAN-CONG.md](PHAN-CONG.md)) |
+| 2 | Hưng | | Steward dữ liệu + Phụ trách rủi ro AI | Phần A câu 1–6, bản đồ vai trò (owner/steward/custodian/consumer) |
+| 3 | Hoàng | | Phụ trách quyền riêng tư + Kiểm soát/chi phí | Phần A câu 7, 3 thẻ kiểm soát, bản đồ vai trò (Luật 60/2024, 91/2025) |
 
 ## INDIVIDUAL
 
