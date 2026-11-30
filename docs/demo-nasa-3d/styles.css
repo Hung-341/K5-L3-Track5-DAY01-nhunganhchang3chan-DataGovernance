@@ -75,18 +75,28 @@ h1 { font-size: clamp(2.8rem, 6.2vw, 6.6rem); line-height: .97; letter-spacing: 
 .trajectory-key span::before { content: ""; width: 22px; border-top: 2px solid; }
 .trajectory-key .key-reference::before { color: #b6d6ff; border-top-style: dashed; }
 .key-reconstruction::before { color: #f6a17c; }
-.check-example {
-  position: absolute; right: clamp(16px, 3vw, 42px); bottom: 75px; display: none; pointer-events: none;
-  background: #111520ee; border: 1px solid #766874; border-radius: 8px; padding: .85rem 1rem;
-  min-width: min(255px, 90%); color: #f1e8e8; font: .86rem/1.35 ui-monospace, monospace;
-}
-[data-chapter="3"] .check-example { display: block; }
-.check-example p { color: var(--muted); margin: 0 0 .65rem; }
-.check-example p span { font-size: .72rem; }
-.check-example dl { display: grid; gap: .3rem; margin: 0 0 .7rem; }
-.check-example dl div { display: flex; justify-content: space-between; gap: .75rem; }
-.check-example dd { margin: 0; }
-.check-example strong { display: block; color: var(--accent); border-top: 1px solid var(--line); padding-top: .55rem; }
+[data-chapter="3"] .viewport-help { display: none; }
+.mission-controls { width: 100%; padding: clamp(20px, 3vw, 42px) clamp(18px, 4vw, 56px) 44px; }
+.controls-heading { margin-bottom: clamp(15px, 2.3vw, 28px); }
+.controls-heading .eyebrow { margin-bottom: .65rem; }
+.controls-heading h2 { font-size: clamp(2rem, 4.5vw, 4.3rem); letter-spacing: -.055em; line-height: 1; margin: 0; }
+.control-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(9px, 1.4vw, 20px); }
+.control-card { display: flex; flex-direction: column; background: #12161ff5; border: 1px solid #595360; border-radius: 10px; overflow-wrap: anywhere; }
+.control-card:has(button[aria-pressed="true"]) { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.control-card h3 { margin: 0; }
+.control-card button { width: 100%; text-align: start; background: transparent; border: 0; border-radius: 9px 9px 0 0; padding: .8rem .95rem; font-weight: 750; font-size: clamp(1rem, 1.5vw, 1.25rem); }
+.control-card button:hover, .control-card button[aria-pressed="true"] { background: #523429; }
+.control-card button:focus-visible { outline-offset: -4px; }
+.control-card button span { display: block; margin-bottom: .2rem; color: #ffc4a8; font-size: .77rem; font-weight: 600; }
+.control-card dl { margin: 0; padding: .25rem .95rem .55rem; line-height: 1.32; }
+.control-card dl div { padding: .38rem 0; border-bottom: 1px solid #31343d; }
+.control-card dl div:last-child { border-bottom: 0; }
+.control-card dt { color: var(--muted); font-size: .73rem; font-weight: 650; margin-bottom: .13rem; }
+.control-card dd { margin: 0; font-size: clamp(.84rem, 1.15vw, 1rem); }
+.control-cost { margin: auto 0 0; padding: .6rem .95rem; border-top: 1px solid #31343d; color: #ffc4a8; font-weight: 750; }
+.control-cost span { margin-left: .2rem; color: var(--muted); font-size: .8rem; font-weight: 450; }
+.control-takeaway { margin: .9rem 0 0; padding: .7rem .95rem; border-left: 2px solid var(--accent); border-radius: 0 5px 5px 0; background: #1d1c27f2; font-size: clamp(.84rem, 1.3vw, 1rem); line-height: 1.4; }
+.control-takeaway strong { color: #ffc4a8; }
 
 .player { display: grid; grid-template-columns: auto minmax(95px, 1fr); gap: 8px 18px; align-items: center; padding: 13px 0 0; }
 .play-controls { display: flex; align-items: center; gap: 8px; }
@@ -108,6 +118,17 @@ h1 { font-size: clamp(2.8rem, 6.2vw, 6.6rem); line-height: .97; letter-spacing: 
 .footer { min-height: 48px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 15px; color: var(--muted); font-size: .75rem; }
 kbd { font-family: ui-monospace, monospace; border: 1px solid #585460; border-radius: 3px; padding: 1px 4px; margin-right: .2em; }
 
+@media (min-width: 761px) and (max-height: 800px) {
+  [data-chapter="3"] .masthead { min-height: 56px; }
+  .mission-controls { padding-block: 16px 28px; }
+  .controls-heading { margin-bottom: 13px; }
+  .controls-heading .eyebrow { margin-bottom: .4rem; }
+  .controls-heading h2 { font-size: 2.35rem; }
+  .control-card button { padding-block: .55rem; }
+  .control-card dl div { padding-block: .28rem; }
+  .control-takeaway { margin-top: .55rem; padding-block: .5rem; }
+}
+
 @media (max-width: 760px) {
   .masthead { min-height: 61px; gap: 12px; }
   .course { display: none; }
@@ -116,6 +137,7 @@ kbd { font-family: ui-monospace, monospace; border: 1px solid #585460; border-ra
   .stage { min-height: 565px; }
   .scrim { background: linear-gradient(90deg, #080a13ed, #080a13af 39%, transparent 94%), linear-gradient(0deg, #090b13c9, transparent 15%); }
   .shortcuts { display: none; }
+  .control-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 540px) {
@@ -133,11 +155,10 @@ kbd { font-family: ui-monospace, monospace; border: 1px solid #585460; border-ra
   .stage-caption { left: 20px; bottom: 10px; }
   .viewport-help { bottom: auto; top: 235px; }
   .trajectory-key { right: 13px; bottom: auto; top: 195px; font-size: .66rem; }
-  .check-example { right: 13px; bottom: auto; top: 142px; padding: .44rem .6rem; min-width: 0; font-size: .72rem; }
-  .check-example p { margin-bottom: .35rem; }
-  .check-example dl { margin-bottom: .4rem; }
-  .check-example strong { padding-top: .35rem; }
-  [data-chapter="2"] .viewport-help, [data-chapter="3"] .viewport-help { display: none; }
+  [data-chapter="2"] .viewport-help { display: none; }
+  [data-chapter="3"] .scene { height: 188px; }
+  [data-chapter="3"] .stage-caption { bottom: auto; top: 169px; }
+  .mission-controls { order: 1; padding-bottom: 18px; }
   .chapters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .player { grid-template-columns: 1fr; gap: 12px; }
 }

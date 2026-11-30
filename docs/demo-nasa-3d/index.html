@@ -41,14 +41,45 @@
         <span class="key-reference">Đường dẫn đường dự kiến</span>
         <span class="key-reconstruction">Đường tái dựng sau sự cố</span>
       </div>
-      <aside class="check-example" aria-label="Ví dụ đối chiếu biến thiên vận tốc">
-        <p>Một sự kiện AMD <span>· ví dụ minh họa</span></p>
-        <dl>
-          <div><dt>Mặt đất</dt><dd>1,00 mm/s</dd></div>
-          <div><dt>Tàu tính</dt><dd>4,45 mm/s</dd></div>
-        </dl>
-        <strong>Lệch 77,5% → chờ duyệt</strong>
-      </aside>
+      <section class="mission-controls" id="control-cards" aria-labelledby="controls-title" hidden>
+        <div class="controls-heading">
+          <p class="eyebrow">Đề xuất của nhóm · Ca NASA 1999</p>
+          <h2 id="controls-title">Ba thẻ kiểm soát</h2>
+        </div>
+        <div class="control-grid">
+          <article class="control-card">
+            <h3><button type="button" data-control="1" aria-pressed="true"><span>Thẻ 1 · Nhận tệp</span>Kiểm tra đơn vị</button></h3>
+            <dl>
+              <div><dt>Ngưỡng</dt><dd>Chặn tệp nếu có ≥ 1 giá trị khai sai hoặc thiếu đơn vị N·s, hoặc phiên bản chưa được duyệt.</dd></div>
+              <div><dt>Người ký</dt><dd>Trưởng nhóm dẫn đường.</dd></div>
+              <div><dt>Tự động</dt><dd>Cách ly tệp và mở phiếu sự cố.</dd></div>
+              <div><dt>Bằng chứng</dt><dd>Mã tệp, đơn vị khai báo, lý do chặn và mã phiếu.</dd></div>
+            </dl>
+            <p class="control-cost">1.500 USD <span>năm đầu</span></p>
+          </article>
+          <article class="control-card">
+            <h3><button type="button" data-control="2" aria-pressed="false"><span>Thẻ 2 · Tính quỹ đạo</span>Đối chiếu hai nguồn</button></h3>
+            <dl>
+              <div><dt>Ngưỡng</dt><dd>Thiếu đối chứng hoặc độ lệch vượt mức lớn hơn giữa 5% độ lớn Δv tham chiếu và 0,01 mm/s.</dd></div>
+              <div><dt>Người ký</dt><dd>Kỹ sư hệ thống nhiệm vụ.</dd></div>
+              <div><dt>Tự động</dt><dd>Giữ nghiệm quỹ đạo, mở phiếu bất thường ISA.</dd></div>
+              <div><dt>Bằng chứng</dt><dd>Hai giá trị Δv, độ lệch, ngưỡng và mã phiếu.</dd></div>
+            </dl>
+            <p class="control-cost">6.600 USD <span>năm đầu</span></p>
+          </article>
+          <article class="control-card">
+            <h3><button type="button" data-control="3" aria-pressed="false"><span>Thẻ 3 · Trước quyết định bay</span>Khóa trạng thái sẵn sàng</button></h3>
+            <dl>
+              <div><dt>Ngưỡng</dt><dd>0 phiếu nghiêm trọng còn mở, 2 nghiệm độc lập, chênh ≤ 20 km, mỗi cận dưới 95% ≥ 100 km.</dd></div>
+              <div><dt>Người ký</dt><dd>Quản lý vận hành bay.</dd></div>
+              <div><dt>Tự động</dt><dd>Khóa trạng thái sẵn sàng khi thiếu điều kiện.</dd></div>
+              <div><dt>Bằng chứng</dt><dd>Phiên bản nghiệm, cận điểm, mã phiếu và quyết định đã ký.</dd></div>
+            </dl>
+            <p class="control-cost">7.000 USD <span>năm đầu</span></p>
+          </article>
+        </div>
+        <p class="control-takeaway"><strong>Nhóm chọn Thẻ 2.</strong> Số mặt đất 1,00 mm/s so với số tàu 4,45 mm/s lệch 77,5% trong ví dụ giả định. Đối chiếu độc lập phát hiện được lỗi ngay cả khi nhãn đơn vị ghi đúng.</p>
+      </section>
       <p class="stage-caption">Minh họa 3D · Quỹ đạo và kích thước được giản lược</p>
     </section>
 
@@ -63,12 +94,12 @@
         <button type="button" data-index="0" aria-current="step"><span>1</span> <span><small>Tháng 4</small><strong>Dấu hiệu</strong></span></button>
         <button type="button" data-index="1"><span>2</span> <span><small>23/09</small><strong>Mất liên lạc</strong></span></button>
         <button type="button" data-index="2"><span>3</span> <span><small>29/09</small><strong>Xác định lỗi</strong></span></button>
-        <button type="button" data-index="3"><span>4</span> <span><small>10/11</small><strong>Bài học</strong></span></button>
+        <button type="button" data-index="3"><span>4</span> <span><small>Đề xuất của nhóm</small><strong>Ba thẻ kiểm soát</strong></span></button>
       </nav>
     </section>
 
     <footer class="footer">
-      <span>Gia Bảo <span class="separator">/</span> Trình bày 2 phút</span>
+      <span>Gia Bảo · Hưng · Hoàng <span class="separator">/</span> Trình bày 2 phút</span>
       <span class="shortcuts"><kbd>1</kbd>–<kbd>4</kbd> Đổi mốc <span class="separator">/</span> <kbd>Space</kbd> Phát hoặc dừng</span>
       <a href="mars-climate-orbiter-a1.pdf">Bản in A1 ↓</a>
     </footer>

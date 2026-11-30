@@ -36,12 +36,15 @@
   const playIcon = element("play-icon");
   const playLabel = element("play-label");
   const date = element("chapter-date");
+  const chapterCopy = date.closest(".chapter-copy");
   const title = element("chapter-title");
   const summary = element("chapter-summary");
   const factLabel = element("fact-label");
   const factValue = element("fact-value");
   const source = element("chapter-source");
   const chapterButtons = [...document.querySelectorAll("[data-index]")];
+  const controlCards = element("control-cards");
+  const controlButtons = [...controlCards.querySelectorAll("[data-control]")];
   const viewportHelp = element("viewport-help");
 
   let model;
@@ -89,6 +92,8 @@
     if (index !== current) {
       current = index;
       demo.dataset.chapter = index;
+      chapterCopy.hidden = index === 3;
+      controlCards.hidden = index !== 3;
       date.textContent = chapter.date;
       title.textContent = chapter.title;
       summary.textContent = chapter.summary;
@@ -134,6 +139,9 @@
     setPlaying(false);
   });
   chapterButtons.forEach((button, index) => button.addEventListener("click", () => goToChapter(index)));
+  controlButtons.forEach((button) => button.addEventListener("click", () => {
+    controlButtons.forEach((candidate) => candidate.setAttribute("aria-pressed", String(candidate === button)));
+  }));
   fullscreen.hidden = !document.fullscreenEnabled;
   fullscreen.addEventListener("click", async () => {
     try {
@@ -155,6 +163,12 @@
     }
   });
 
+  const openControlsFromLink = () => {
+    if (location.hash === "#the-kiem-soat") goToChapter(3);
+  };
+
   updateRender(0);
+  openControlsFromLink();
+  window.addEventListener("hashchange", openControlsFromLink);
   requestAnimationFrame(frame);
 })();

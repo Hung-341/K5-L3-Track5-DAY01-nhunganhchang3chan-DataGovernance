@@ -12,7 +12,7 @@ Mở [index.html](index.html) trong Chrome, Edge hoặc Firefox từ thư mục 
 | 1 | 0:00 · Dấu hiệu | Nhóm dẫn đường thấy dấu hiệu bất thường từ tháng 4. |
 | 2 | 0:25 · Mất liên lạc | Chạy tiếp để xem cảnh minh họa tàu đi khuất sau Sao Hỏa. |
 | 3 | 0:55 · Xác định lỗi | So hai đường minh họa và giải thích vì sao lbf·s được đọc như N·s. |
-| 4 | 1:25 · Bài học | Nêu đề xuất đối chiếu Δv mặt đất với số do tàu tính và chỉ ví dụ minh họa phát hiện độ lệch. |
+| 4 | 1:25 · Ba thẻ kiểm soát | Cả ba thẻ hiện cùng lúc. Bấm tên thẻ để làm nổi bật phần đang nói. Bảo nói Thẻ 1, Hưng nói Thẻ 2, Hoàng nói Thẻ 3 và chốt lựa chọn của nhóm. |
 
 Quỹ đạo, tỷ lệ kích thước và chuyển động trong cảnh 3D phục vụ minh họa. Dữ kiện lịch sử lấy từ [báo cáo điều tra giai đoạn I của NASA](https://llis.nasa.gov/llis_lib/pdf/1009464main1_0641-mr.pdf). Mô hình tàu dựng lại theo [hình tàu trong hồ sơ báo chí JPL](https://www.jpl.nasa.gov/news/press_kits/mcoarrivehq.pdf).
 
