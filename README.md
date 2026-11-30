@@ -102,7 +102,7 @@ Trích luật: [Luật Dữ liệu 60/2024](docs/handouts/08-trich-luat-du-lieu-
 > - Mỗi kết luận phải **trỏ tới bằng chứng**: một chi tiết có ngày hoặc nguồn trong hồ sơ ca, email, ticket hay log.
 > - Vai trò ghi **một chức danh**, không ghi "phòng IT" hay "cả nhóm".
 > - Thẻ kiểm soát phải có **ngưỡng, người ký, cách tự động, bằng chứng**. "Nâng cao nhận thức" không đạt.
-> - Được dùng agent để hỏi và hiểu. Bài được chấm cả phần trình bày và lý lẽ của nhóm; agent không điền thay phiếu hay thẻ.
+> - Được dùng agent để hỏi và hiểu. Bài được chấm cả phần trình bày và lý lẽ của nhóm.
 
 ## Chấm điểm
 
