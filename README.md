@@ -16,13 +16,14 @@
 
 > **Ví dụ hư cấu.** CaseCo (công ty vận hành app đặt xe) và mọi số liệu về CaseCo là giả lập. Ba ca trong [`docs/ho-so-ca/`](docs/ho-so-ca/) là sự kiện có thật, có ghi nguồn.
 
-Trong 3 giờ bạn sẽ phân biệt **governance** với **management**, gán đúng **owner / steward / custodian / consumer**, đọc một sự cố thật theo chuỗi *lỗi tồn tại → có người thấy → quyết định chính thức*, và viết **thẻ kiểm soát** kiểm tra được.
+Trong 3 giờ bạn sẽ phân biệt **governance** với **management**, gán đúng **owner / steward / custodian / consumer**, đọc một sự cố thật theo chuỗi _lỗi tồn tại → có người thấy → quyết định chính thức_, và viết **thẻ kiểm soát** kiểm tra được.
 
 **Dành cho ai:** học viên không cần nền kỹ thuật. Phần chính làm trên giấy; notebook là phần mở rộng cho ai muốn tự tra dữ liệu.
 
 **Sau buổi học bạn làm được:**
-- chỉ ra *quyết định nào* bị thiếu đằng sau một sự cố dữ liệu, thay vì chỉ nêu lỗi kỹ thuật;
-- giao quyết định đó cho *một chức danh* cụ thể (owner, steward, custodian hay consumer);
+
+- chỉ ra _quyết định nào_ bị thiếu đằng sau một sự cố dữ liệu, thay vì chỉ nêu lỗi kỹ thuật;
+- giao quyết định đó cho _một chức danh_ cụ thể (owner, steward, custodian hay consumer);
 - viết thẻ kiểm soát có ngưỡng, người ký, cách tự động và bằng chứng, rồi tính xem có đáng làm không.
 
 Mục tiêu không phải tìm ra lỗi kỹ thuật, mà là **gọi đúng quyết định bị thiếu, giao cho đúng người, và đặt kiểm soát** có ngưỡng, người ký, cách tự động và bằng chứng.
@@ -71,33 +72,33 @@ flowchart LR
     C --> X["2:45 Chốt bài<br/>phiếu ra lớp"]
 ```
 
-| Giờ | Phần | Tài liệu |
-|---|---|---|
-| 0:00–0:10 | Mở đầu, bình chọn "Governance dữ liệu là việc của phòng IT" | [Hồ sơ CaseCo](docs/handouts/01-ho-so-caseco.md) |
-| 0:10–0:30 | Vòng 1 · Ai quyết định? | [handout 02](docs/handouts/02-vong-1-ai-quyet-dinh.md) |
-| 0:30–0:50 | Vòng 2 · Một dòng RACI | [handout 03](docs/handouts/03-vong-2-mau-raci.md) |
-| 0:50–1:10 | Vòng 3 · Ca nào thiếu gì? | [handout 04](docs/handouts/04-vong-3-the-ca.md) |
-| 1:10–1:20 | Nghỉ | |
-| 1:20–2:10 | Lab · Mổ xẻ một sự cố | [handout 05](docs/handouts/05-lab-phieu-mo-xe.md), [hồ sơ ca](docs/ho-so-ca/) |
-| 2:10–2:45 | Capstone · Làm quen CaseCo | [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md) |
-| 2:45–3:00 | Chốt bài, phiếu ra lớp | [handout 07](docs/handouts/07-phieu-ra-lop-va-thang-cham.md) |
+| Giờ       | Phần                                                        | Tài liệu                                                                      |
+| --------- | ----------------------------------------------------------- | ----------------------------------------------------------------------------- |
+| 0:00–0:10 | Mở đầu, bình chọn "Governance dữ liệu là việc của phòng IT" | [Hồ sơ CaseCo](docs/handouts/01-ho-so-caseco.md)                              |
+| 0:10–0:30 | Vòng 1 · Ai quyết định?                                     | [handout 02](docs/handouts/02-vong-1-ai-quyet-dinh.md)                        |
+| 0:30–0:50 | Vòng 2 · Một dòng RACI                                      | [handout 03](docs/handouts/03-vong-2-mau-raci.md)                             |
+| 0:50–1:10 | Vòng 3 · Ca nào thiếu gì?                                   | [handout 04](docs/handouts/04-vong-3-the-ca.md)                               |
+| 1:10–1:20 | Nghỉ                                                        |                                                                               |
+| 1:20–2:10 | Lab · Mổ xẻ một sự cố                                       | [handout 05](docs/handouts/05-lab-phieu-mo-xe.md), [hồ sơ ca](docs/ho-so-ca/) |
+| 2:10–2:45 | Capstone · Làm quen CaseCo                                  | [handout 06](docs/handouts/06-capstone-lam-quen-caseco.md)                    |
+| 2:45–3:00 | Chốt bài, phiếu ra lớp                                      | [handout 07](docs/handouts/07-phieu-ra-lop-va-thang-cham.md)                  |
 
 Trích luật: [Luật Dữ liệu 60/2024](docs/handouts/08-trich-luat-du-lieu-60-2024.md), [Luật BVDLCN 91/2025](docs/handouts/09-trich-luat-bao-ve-du-lieu-ca-nhan-91-2025.md) · Lab dạng web: [`docs/lab/lab-ngay-1.html`](docs/lab/lab-ngay-1.html) (mở bằng trình duyệt).
 
 ### Lab mở rộng · Vụ doanh thu kênh Ví "giảm 18%"
 
-| Bước | Bạn làm gì | Câu cần trả lời bằng bằng chứng |
-|---|---|---|
-| **1** | đọc dashboard, giao dịch, log ETL, ticket, email | lỗi gì tồn tại, từ ngày nào? |
-| **2** | xếp 12 thẻ sự kiện thành timeline | ai đã thấy, khi nào, và quyết định nào không được ra? |
-| **3** | điền vai trò cho danh mục tài sản dữ liệu | ai là owner, steward, custodian, consumer? |
-| **4** | ước chi phí `C = C_hỏng + C_làm_lại + C_cơ_hội` | mỗi tham số lấy từ nguồn nào, giả định gì? |
-| Mở rộng | Friday Afternoon Measurement trên 100 bản ghi | tỉ lệ bản ghi sạch là bao nhiêu? |
+| Bước    | Bạn làm gì                                       | Câu cần trả lời bằng bằng chứng                       |
+| ------- | ------------------------------------------------ | ----------------------------------------------------- |
+| **1**   | đọc dashboard, giao dịch, log ETL, ticket, email | lỗi gì tồn tại, từ ngày nào?                          |
+| **2**   | xếp 12 thẻ sự kiện thành timeline                | ai đã thấy, khi nào, và quyết định nào không được ra? |
+| **3**   | điền vai trò cho danh mục tài sản dữ liệu        | ai là owner, steward, custodian, consumer?            |
+| **4**   | ước chi phí `C = C_hỏng + C_làm_lại + C_cơ_hội`  | mỗi tham số lấy từ nguồn nào, giả định gì?            |
+| Mở rộng | Friday Afternoon Measurement trên 100 bản ghi    | tỉ lệ bản ghi sạch là bao nhiêu?                      |
 
 ## Luật chơi
 
 > [!IMPORTANT]
-> - **Không đưa dữ liệu cá nhân thật** (của bạn, đồng nghiệp, khách hàng) vào bài, notebook hay prompt cho agent.
+
 > - Mỗi kết luận phải **trỏ tới bằng chứng**: một chi tiết có ngày hoặc nguồn trong hồ sơ ca, email, ticket hay log.
 > - Vai trò ghi **một chức danh**, không ghi "phòng IT" hay "cả nhóm".
 > - Thẻ kiểm soát phải có **ngưỡng, người ký, cách tự động, bằng chứng**. "Nâng cao nhận thức" không đạt.
@@ -149,13 +150,13 @@ docs/lab/          bản lab dạng web
 <details>
 <summary><b>Lỗi thường gặp</b></summary>
 
-| Triệu chứng | Nguyên nhân | Cách gỡ |
-|---|---|---|
-| `ModuleNotFoundError: duckdb` | thiếu thư viện | `pip install -r requirements.txt` |
-| `CẢNH BÁO: dữ liệu KHÁC manifest` | tệp trong `data/` bị sửa hoặc thiếu | `git checkout -- data/`, nếu vẫn lỗi báo giảng viên |
-| `ResourceInUseException` | còn kết quả `execute()` chưa đọc | dùng `con.sql(...).df()` như trong notebook |
-| `Catalog Error: Table ... does not exist` | gõ sai tên view | xem `L.TABLES` |
-| `check_submission` báo thiếu tệp hoặc còn "…" | bài chưa đủ | điền hết chỗ trống rồi kiểm tra lại |
+| Triệu chứng                                   | Nguyên nhân                         | Cách gỡ                                             |
+| --------------------------------------------- | ----------------------------------- | --------------------------------------------------- |
+| `ModuleNotFoundError: duckdb`                 | thiếu thư viện                      | `pip install -r requirements.txt`                   |
+| `CẢNH BÁO: dữ liệu KHÁC manifest`             | tệp trong `data/` bị sửa hoặc thiếu | `git checkout -- data/`, nếu vẫn lỗi báo giảng viên |
+| `ResourceInUseException`                      | còn kết quả `execute()` chưa đọc    | dùng `con.sql(...).df()` như trong notebook         |
+| `Catalog Error: Table ... does not exist`     | gõ sai tên view                     | xem `L.TABLES`                                      |
+| `check_submission` báo thiếu tệp hoặc còn "…" | bài chưa đủ                         | điền hết chỗ trống rồi kiểm tra lại                 |
 
 </details>
 
